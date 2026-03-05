@@ -1,7 +1,7 @@
 absl-py==2.4.0
 ai-edge-quantizer-nightly==0.0.1.dev20240718
 ai-edge-torch==0.2.0
-ai-parade==0.1.0a4
+ai-parade==0.1.0a5
 annotated-doc==0.0.4
 annotated-types==0.7.0
 antlr4-python3-runtime==4.9.3
