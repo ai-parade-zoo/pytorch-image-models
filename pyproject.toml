@@ -4,14 +4,12 @@ build-backend = "pdm.backend"
 
 [project]
 name = "timm"
-authors = [
-    {name = "Ross Wightman", email = "ross@huggingface.co"},
-]
+authors = [{ name = "Ross Wightman", email = "ross@huggingface.co" }]
 description = "PyTorch Image Models"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 keywords = ["pytorch", "image-classification"]
-license = {text = "Apache-2.0"}
+license = { text = "Apache-2.0" }
 classifiers = [
         'Development Status :: 5 - Production/Stable',
         'Intended Audience :: Education',
@@ -42,6 +40,9 @@ homepage = "https://github.com/huggingface/pytorch-image-models"
 documentation = "https://huggingface.co/docs/timm/en/index"
 repository = "https://github.com/huggingface/pytorch-image-models"
 
+[dependency-groups]
+ai-parade = ["ai-parade>=0.2.0a2"]
+
 [tool.pdm.dev-dependencies]
 test = [
         'pytest',
@@ -58,10 +59,10 @@ path = "timm/version.py"
 [tool.pytest.ini_options]
 testpaths = ['tests']
 markers = [
-    "base: marker for model tests using the basic setup",
-    "cfg: marker for model tests checking the config",
-    "torchscript: marker for model tests using torchscript",
-    "features: marker for model tests checking feature extraction",
-    "fxforward: marker for model tests using torch fx (only forward)",
-    "fxbackward: marker for model tests using torch fx (only backward)",
+        "base: marker for model tests using the basic setup",
+        "cfg: marker for model tests checking the config",
+        "torchscript: marker for model tests using torchscript",
+        "features: marker for model tests checking feature extraction",
+        "fxforward: marker for model tests using torch fx (only forward)",
+        "fxbackward: marker for model tests using torch fx (only backward)",
 ]
